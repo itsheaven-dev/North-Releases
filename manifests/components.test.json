@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "test-only",
+  "updatesEnabled": false,
+  "components": [
+    {
+      "name": "North Test Component",
+      "appid": "ifmcdejhfkkgckkkpnnmlpommgaabkne",
+      "publicKeySha256": "85c234975aa62aaafddcbfecc6001ad49b2f592ee34ff8a491eb1753c696183e",
+      "packages": [
+        {
+          "version": "1.0.0",
+          "size": 989,
+          "sha256": "a4158f3bdb38a4e7295e266a3c10d5f492f7c335c5556b0157c7d677c782b9bd",
+          "url": "https://github.com/itsheaven-dev/North-Releases/releases/download/component-test-v1/north-test-1.0.0.crx"
+        },
+        {
+          "version": "1.0.1",
+          "size": 989,
+          "sha256": "d132af770836f3885c31bd58fc1d624fca81a8b37bc1db818b07f0bb8c6fee70",
+          "url": "https://github.com/itsheaven-dev/North-Releases/releases/download/component-test-v1/north-test-1.0.1.crx"
+        }
+      ]
+    }
+  ]
+}
